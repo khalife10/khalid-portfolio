@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Linkedin, Send } from "lucide-react";
+import { Mail, Phone, Github, Linkedin, MapPin, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -53,7 +53,7 @@ export default function Contact() {
       <div className="flex flex-col gap-6 max-w-2xl">
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight">Contact</h1>
         <p className="text-xl text-muted-foreground leading-relaxed">
-          Une idée à partager, un projet à discuter ? N'hésitez pas à me contacter !
+          Un projet Cloud, DevOps ou logiciel à discuter ? N'hésitez pas à me contacter !
         </p>
       </div>
 
@@ -61,31 +61,62 @@ export default function Contact() {
         {/* Contact Info */}
         <div className="flex flex-col gap-12">
           <div className="flex flex-col gap-8">
-            <div className="flex items-center gap-6 group cursor-pointer">
+            <a href="mailto:khalifeabdelaziz@gmail.com" className="flex items-center gap-6 group cursor-pointer">
               <div className="w-14 h-14 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue transition-colors group-hover:bg-royal-blue group-hover:text-white">
                 <Mail className="w-6 h-6" />
               </div>
               <div>
                 <p className="text-sm font-medium text-muted-foreground uppercase tracking-widest">Email</p>
-                <p className="text-xl font-bold italic">djazimes@gmail.com</p>
+                <p className="text-xl font-bold italic">khalifeabdelaziz@gmail.com</p>
               </div>
-            </div>
+            </a>
 
-            <div className="flex items-center gap-6 group cursor-pointer">
+            <a href="tel:+23585848590" className="flex items-center gap-6 group cursor-pointer">
+              <div className="w-14 h-14 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue transition-colors group-hover:bg-royal-blue group-hover:text-white">
+                <Phone className="w-6 h-6" />
+              </div>
+              <div>
+                <p className="text-sm font-medium text-muted-foreground uppercase tracking-widest">Téléphone</p>
+                <p className="text-xl font-bold italic">+235 85 84 85 90</p>
+                <p className="text-xl font-bold italic">+235 91 26 94 06</p>
+              </div>
+            </a>
+
+            <a href="https://github.com/khalife10" target="_blank" rel="noopener noreferrer" className="flex items-center gap-6 group cursor-pointer">
+              <div className="w-14 h-14 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue transition-colors group-hover:bg-royal-blue group-hover:text-white">
+                <Github className="w-6 h-6" />
+              </div>
+              <div>
+                <p className="text-sm font-medium text-muted-foreground uppercase tracking-widest">GitHub</p>
+                <p className="text-xl font-bold italic">github.com/khalife10</p>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/khalid-abdel-aziz-86bb8433a/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-6 group cursor-pointer">
               <div className="w-14 h-14 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue transition-colors group-hover:bg-royal-blue group-hover:text-white">
                 <Linkedin className="w-6 h-6" />
               </div>
               <div>
                 <p className="text-sm font-medium text-muted-foreground uppercase tracking-widest">LinkedIn</p>
-                <p className="text-xl font-bold italic">linkedin.com/in/abakar-djazime</p>
+                <p className="text-xl font-bold italic">linkedin.com/in/khalid-abdel-aziz-86bb8433a</p>
+              </div>
+            </a>
+
+            <div className="flex items-center gap-6 group cursor-pointer">
+              <div className="w-14 h-14 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue transition-colors group-hover:bg-royal-blue group-hover:text-white">
+                <MapPin className="w-6 h-6" />
+              </div>
+              <div>
+                <p className="text-sm font-medium text-muted-foreground uppercase tracking-widest">Localisation</p>
+                <p className="text-xl font-bold italic">N'Djamena, Tchad</p>
               </div>
             </div>
           </div>
 
           <div className="bg-secondary p-12 rounded-4xl flex flex-col gap-6">
-            <h3 className="text-2xl font-bold">Services proposés</h3>
+            <h3 className="text-2xl font-bold">Domaines d'expertise</h3>
             <ul className="flex flex-col gap-4">
-              {["Conception de sites web vitrine", "Portfolios personnalisés", "Design UI/UX", "Développement Mobile"].map((service, i) => (
+              {["Cloud & DevOps (Kubernetes, Docker, CI/CD)", "Cybersécurité applicative & réseau", "Développement logiciel (Java, C#, Python)", "Réseaux & Télécommunications"].map((service, i) => (
                 <li key={i} className="flex items-center gap-3 text-muted-foreground">
                   <div className="w-1.5 h-1.5 rounded-full bg-royal-blue" />
                   {service}

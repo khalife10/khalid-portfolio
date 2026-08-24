@@ -19,16 +19,16 @@ export default function About() {
           >
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight">À Propos de moi</h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              Je m'appelle <span className="text-royal-blue font-bold">Abakar Djazime Saleh</span>, je suis un développeur junior, actuellement en première année de cycle ingénieur, spécialité Cloud et Virtualisation.
+              Je m'appelle <span className="text-royal-blue font-bold">Khalid Abdel-Aziz</span>, Ingénieur en Informatique spécialisé en Cloud Computing et Data Security, avec une solide formation en développement logiciel, réseaux informatiques et télécommunications.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Passionné depuis toujours par l'informatique, j'ai toujours été fasciné par la manière dont le développement logiciel peut transformer des idées en solutions concrètes et utiles pour les utilisateurs. Diplômé d'une licence en génie logiciel et systèmes d'information, j'ai acquis une solide base théorique et pratique qui me permet de concevoir des solutions fiables et évolutives, alliant design et technologie.
+              Fort d'une double expertise en informatique et en réseaux & télécommunications, je m'intéresse particulièrement à la sécurité des systèmes, aux environnements Cloud et aux infrastructures de communication. Mon parcours combine développement logiciel, Cloud, DevOps, cybersécurité et administration réseau.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Mon parcours m'a mené à travailler sur des projets variés, de l'application full-stack à l'intégration ERP, en passant par le développement mobile. Curieux et déterminé, je m'efforce constamment de me perfectionner pour répondre aux défis du monde numérique actuel. Cette diversité m'a appris à m'adapter et à évoluer dans un environnement numérique en constante évolution.
+              Je travaille notamment avec les technologies de conteneurisation et d'orchestration telles que Docker et Kubernetes, ainsi qu'avec différents frameworks de développement backend et frontend (Spring Boot, Quarkus, .NET, Angular). Mes stages en banque et dans les institutions de télécommunications m'ont permis de conjuguer rigueur technique et sens de l'innovation.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed italic border-l-4 border-royal-blue pl-6 py-2 bg-secondary/30 rounded-r-xl">
-              "Je suis convaincu que l'apprentissage constant et la pratique régulière sont essentiels pour devenir un développeur complet et un professionnel polyvalent."
+              "Rigoureux et doté d'un esprit d'apprentissage continu, je mets mes compétences au service de la performance technique et de l'innovation numérique."
             </p>
           </motion.div>
         
@@ -42,8 +42,8 @@ export default function About() {
           className="rounded-[3rem] overflow-hidden bg-secondary border border-border"
         >
           <img
-            src="assets/profil.jpg"
-            alt="Portrait Abakar"
+            src="/assets/profil.jpg"
+            alt="Portrait Khalid Abdel-Aziz"
             className={`w-full h-full object-cover transition-all duration-700 ${isImageColor ? 'grayscale-0' : 'grayscale'} hover:grayscale-0`}
           />
         </motion.div>
@@ -59,22 +59,28 @@ export default function About() {
           <div className="flex flex-col gap-8">
             {[
 
-              {  year: "Récent", 
-                title: "Développeur Mobile UX/UI", 
-                company: "BudgetFlow", 
-                desc: "Développement d'une application mobile de gestion budgétaire avec un focus sur la simplicité et l'expérience utilisateur." 
+              {  year: "2024 - 2025",
+                title: "Stage de fin d'études — Cloud & Sécurité",
+                company: "Société Tunisienne de Banque, Tunis",
+                desc: "Développement d'une application microservices conteneurisée déployée sur Kubernetes, avec mise en œuvre de solutions de sécurité applicative/réseau et automatisation des processus DevOps."
               },
-              { 
-                year: "Projet", 
-                title: "Intégration Odoo & Digitalisation", 
-                company: "Solution Sécurité Bâtiment", 
-                desc: "Contribution à l'intégration d'un module Odoo et optimisation de la présence digitale de l'entreprise." 
+              {
+                year: "2023 - 2024",
+                title: "Stage de perfectionnement — Développeur Logiciel",
+                company: "La Poste Tunisienne, Tunis",
+                desc: "Conception et implémentation de solutions logicielles (MERN Stack) et optimisation des performances des applications."
               },
-              { 
-                year: "Projet", 
-                title: "Développeur Full-stack", 
-                company: "Centre de Formation", 
-                desc: "Création d'une application de gestion complète (interface et serveur) en appliquant les bonnes pratiques de développement." 
+              {
+                year: "2022 - 2023",
+                title: "Stage d'initiation — Développement Web",
+                company: "La Poste Tunisienne, Tunis",
+                desc: "Développement et maintenance de site web, participation à la planification de projets et collaboration au sein d'équipes multidisciplinaires."
+              },
+              {
+                year: "2021 - 2022",
+                title: "Stage technique — Réseaux & Télécommunications",
+                company: "Camtel, Yaoundé",
+                desc: "Déploiement et maintenance d'infrastructures de télécommunications, configuration de routeurs, commutateurs et VLANs, tests de connectivité et support technique."
               }
             ].map((item, i) => (
               <div key={i} className="flex flex-col gap-2 relative pl-8 border-l border-border">
@@ -94,17 +100,23 @@ export default function About() {
           </div>
           <div className="flex flex-col gap-8">
             {[
-              { 
-                year: "2025 - Présent", 
-                title: "Cycle Ingénieur", 
-                school: "Spécialité Cloud et Virtualisation", 
-                desc: "Première année de cycle ingénieur approfondissant les architectures distribuées." 
+              {
+                year: "2022 - 2025",
+                title: "Diplôme National d'Ingénieur en Informatique",
+                school: "Université Centrale — École Polytechnique, Tunis",
+                desc: "Spécialisation Cloud Computing et Data Security, architectures distribuées et sécurité des systèmes."
               },
-              { 
-                year: "Diplômé", 
-                title: "Licence en Génie Logiciel", 
-                school: "Systèmes d'Information", 
-                desc: "Acquisition d'une solide base théorique et pratique en programmation, conception de systèmes et bases de données." 
+              {
+                year: "2019 - 2022",
+                title: "Licence en Réseaux et Télécommunications",
+                school: "SUP'PTIC, Yaoundé",
+                desc: "Formation en infrastructures réseau, télécommunications et administration système."
+              },
+              {
+                year: "2019",
+                title: "Baccalauréat de l'Enseignement Secondaire",
+                school: "Lycée Privée Baba Lagre, N'Djamena",
+                desc: "Formation générale secondaire."
               }
             ].map((item, i) => (
               <div key={i} className="flex flex-col gap-2 relative pl-8 border-l border-border">
@@ -123,15 +135,15 @@ export default function About() {
         <div className="flex flex-col gap-16">
           <div className="flex flex-col gap-4 max-w-2xl">
             <h2 className="text-4xl font-bold tracking-tight">Compétences Techniques</h2>
-            <p className="text-lg text-white/70">Un profil polyvalent mêlant développement, design et expérience utilisateur.</p>
+            <p className="text-lg text-white/70">Un profil polyvalent combinant développement logiciel, Cloud, DevOps et cybersécurité.</p>
           </div>
-          
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { category: "Développement", skills: ["Web & Mobile", "Odoo Integration", "Déploiement", "Hébergement"] },
-              { category: "Frontend", skills: ["React / Next.js", "UI/UX Design", "Tailwind CSS", "Flutter"] },
-              { category: "Collaboration", skills: [ "Travail en équipe","Communication claire", "Suivi des retours", "Documentation simple"] },
-              { category: "Méthode de travail", skills: ["Analyse des besoins", "Gestion de Projet", "Travail étape par étape", "Respect des délais"] }
+              { category: "Langages", skills: ["C#", "Java", "Python", "HTML / CSS / JavaScript"] },
+              { category: "Frameworks", skills: [".NET", "Spring Boot", "Quarkus", "Angular"] },
+              { category: "Cloud & DevOps", skills: ["Git / GitLab", "Kubernetes", "Shell Script", "Ubuntu"] },
+              { category: "Réseaux & Sécurité", skills: ["Cisco Packet Tracer", "Wireshark", "GNS3 / Nmap", "Palo Alto"] }
             ].map((group, i) => (
               <div key={i} className="flex flex-col gap-6">
                 <h3 className="text-xl font-bold flex items-center gap-2">

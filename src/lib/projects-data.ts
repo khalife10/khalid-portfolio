@@ -19,76 +19,62 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: "ntas-securite-batiments",
-    title: "NTAS - Sécurité des Bâtiments",
-    category: "Solutions BMS & Sécurité",
-    image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/document-uploads/acc-1766945278351.jpeg?width=8000&height=8000&resize=contain",
-    description: "Intégration des solutions de sécurité pour les bâtiments.",
-    content: "Le projet NTAS a consisté en la refonte d'un site web moderne et performant pour renforcer leur présence en ligne. Le site propose une interface claire et intuitive pour présenter leurs services et solutions de surveillance, comme le contrôle d'accès, la vidéosurveillance intelligente et la détection d’intrusion. Des technologies légères, évolutives et soigneusement sélectionnées assurent un développement rapide, un contrôle total de la structure et une expérience utilisateur optimale.",
-    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB"],
+    id: "plateforme-microservices-kubernetes",
+    title: "Plateforme Microservices sécurisée sur Kubernetes",
+    category: "Cloud & DevOps",
+    image: "/assets/architecture-microservices-kubernetes.png",
+    description: "Architecture microservices conteneurisée, déployée sur Kubernetes, avec sécurisation des communications inter-services.",
+    content: "Conception et déploiement d'une application basée sur une architecture microservices conteneurisée, orchestrée avec Kubernetes. Chaque service a été isolé, conteneurisé et déployé de façon indépendante afin de garantir la scalabilité et la résilience de la plateforme.\n\nMise en œuvre de solutions de sécurité applicative et réseau pour protéger les accès externes ainsi que les communications internes entre services. Automatisation des processus de build, de test et de déploiement à l'aide d'outils DevOps afin d'améliorer la fiabilité et la rapidité des mises en production.",
+    technologies: ["Kubernetes", "Docker", "DevOps", "Sécurité applicative", "CI/CD", "Shell Script"],
     gallery: [
-      "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/document-uploads/acc-1766945278351.jpeg?width=8000&height=8000&resize=contain",
-      "/assets/2.jpg",
-      "/assets/3.jpg",
+      "/assets/architecture-microservices-kubernetes.png",
     ],
-    client: "NTAS",
+    client: "Société Tunisienne de Banque — Stage de fin d'études",
+    year: "2024 - 2025",
+  },
+
+  {
+    id: "quarkus-dynamodb",
+    title: "Application Quarkus & DynamoDB",
+    category: "Backend & Cloud",
+    image: "/assets/architecture-quarkus-dynamodb.png",
+    description: "Application de gestion basée sur Quarkus et DynamoDB, avec opérations CRUD et architecture REST.",
+    content: "Mise en place d'une application Quarkus pour la gestion des opérations CRUD sur DynamoDB. Configuration d'une instance DynamoDB Local et développement d'un service « EtudiantService » dédié à la logique métier.\n\nExposition des API via une ressource « EtudiantResource » suivant une architecture REST, complétée par des tests d'intégration garantissant la fiabilité des opérations sur la base de données.",
+    technologies: ["Quarkus", "Java", "DynamoDB", "REST API", "Tests d'intégration"],
+    gallery: [
+      "/assets/architecture-quarkus-dynamodb.png",
+    ],
+    client: "Projet académique — Université Centrale",
     year: "2025",
   },
 
-
   {
-    id: "gestion-centre-formation",
-    title: "Gestion de Centre de Formation",
-    category: "Application Web",
-    image: "/assets/photo3.jpg",
-    description: "Solution full-stack complète pour la gestion administrative et pédagogique d'un centre de formation.",
-    content: "Ce projet consistait à digitaliser l'ensemble des processus d'un centre de formation. Nous avons développé une plateforme permettant la gestion des inscriptions, le suivi pédagogique des apprenants, la planification des cours et la génération automatique des documents administratifs. L'interface a été conçue pour être intuitive tant pour les administrateurs que pour les formateurs.\n\nLe système gère également les émargements numériques, les bilans de fin de formation et l'édition des attestations de réussite, réduisant ainsi la charge administrative de 60%.",
-    technologies: ["React", "Tailwind CSS", "JavaScript", "MongoDB", "Node.js", "Express.js"],
+    id: "erp-gestion-stock",
+    title: "ERP de Gestion de Stock",
+    category: "Microservices",
+    image: "/assets/architecture-erp-stock.png",
+    description: "Application ERP modulaire de gestion de stock, basée sur une architecture microservices et PostgreSQL.",
+    content: "Conception d'une application ERP de gestion de stock structurée en microservices afin d'assurer la modularité et l'évolutivité de la solution. Intégration d'une base de données relationnelle PostgreSQL pour la persistance des données.\n\nMise en œuvre des principes de Clean Architecture pour garantir un code découplé, testable et maintenable sur le long terme.",
+    technologies: ["Microservices", "PostgreSQL", "Clean Architecture", "Java"],
     gallery: [
-      "/assets/photo1.jpg",
-      "/assets/photo2.jpg",
-      "/assets/photo4.jpg"
+      "/assets/architecture-erp-stock.png",
     ],
-    client: "Institut Supérieur de Formation",
+    client: "Projet académique",
     year: "2024",
   },
 
-
-
   {
-    id: "budgetflow-mobile",
-    title: "MyBudget Mobile",
-    category: "Mobile",
-    image: "/assets/m1.jpeg",
-    description: "Application mobile intuitive de gestion budgétaire personnelle, axée sur l'UX.",
-    content: "MyBudget est une application mobile de gestion d'argent personnelle 100 % locale et sécurisée, basée sur la méthode des enveloppes. Elle permet aux utilisateurs de suivre leurs dépenses, visualiser le solde restant par catégorie, créer des enveloppes personnalisées et analyser leurs finances sans compte bancaire ni connexion internet. Simple, privée et intuitive, MyBudget aide à mieux gérer son budget et à limiter les dépenses impulsives.",
-    technologies: ["Flutter", "Dart", "Figma", "SQLite"],
+    id: "pos-dotnet",
+    title: "Application Web de Point de Vente",
+    category: "Développement Web",
+    image: "/assets/architecture-pos-dotnet.png",
+    description: "Application web de gestion des ventes et des produits développée avec .NET et architecture MVC.",
+    content: "Développement d'une application web de gestion des ventes et des produits avec .NET, suivant une architecture MVC. La solution inclut la génération de tokens pour la gestion des sessions et l'export de documents PDF pour les factures et rapports de vente.\n\nIntégration avec une base de données pour la gestion des stocks, des ventes et des utilisateurs de l'application.",
+    technologies: [".NET", "C#", "Architecture MVC", "SQL", "Génération PDF"],
     gallery: [
-      "/assets/m1.jpeg",
-      "/assets/m2.jpeg",
-      "/assets/m3.jpeg",
-      "/assets/m4.jpeg"
+      "/assets/architecture-pos-dotnet.png",
     ],
-    client: "Just-Me",
-    year: "2025",
-  },
-
-
-  {
-    id: "integration-odoo-digitalisation",
-    title: "Intégration Odoo & Digitalisation",
-    category: "Solutions Entreprise",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000",
-    description: "Déploiement de modules Odoo sur mesure et optimisation digitale pour une entreprise de sécurité.",
-    content: "Pour ce client dans le secteur de la sécurité, nous avons implémenté une solution ERP basée sur Odoo. Le projet incluait la personnalisation des modules de gestion des interventions, la facturation automatisée et la mise en place d'un tableau de bord de suivi opérationnel en temps réel pour la direction.\n\nLa solution a permis de connecter les agents sur le terrain via une interface mobile dédiée pour la saisie des rapports d'intervention immédiats.",
-    technologies: ["Odoo", "Python", "PostgreSQL", "XML", "Docker"],
-    gallery: [
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000",
-      "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1000",
-      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1000",
-      "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1000"
-    ],
-    client: "NTAS",
+    client: "Projet académique",
     year: "2024",
   },
 ];

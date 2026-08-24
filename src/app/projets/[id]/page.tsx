@@ -83,12 +83,12 @@ function ProjectContent({ params }: { params: Promise<{ id: string }> }) {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.2 }}
-          className="aspect-square lg:aspect-4/5 rounded-[2.5rem] overflow-hidden border border-border shadow-2xl bg-secondary"
+          className="aspect-square lg:aspect-4/5 rounded-[2.5rem] overflow-hidden border border-border shadow-2xl bg-zinc-950"
         >
-          <img 
-            src={project.image} 
+          <img
+            src={project.image}
             alt={project.title}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain p-6"
             loading="eager"
           />
         </motion.div>
@@ -181,12 +181,12 @@ function ProjectContent({ params }: { params: Promise<{ id: string }> }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className={index === 0 ? "md:col-span-2 aspect-video rounded-4xl overflow-hidden border border-border group cursor-pointer bg-secondary" : "aspect-4/3 rounded-4xl overflow-hidden border border-border group cursor-pointer bg-secondary"}
+              className={index === 0 ? "md:col-span-2 aspect-video rounded-4xl overflow-hidden border border-border group cursor-pointer bg-zinc-950" : "aspect-4/3 rounded-4xl overflow-hidden border border-border group cursor-pointer bg-zinc-950"}
             >
               <img
                 src={img}
                 alt={`${project.title} screenshot ${index + 1}`}
-                className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
+                className="w-full h-full object-contain p-4 transition-transform duration-700 group-hover:scale-110"
                 loading="lazy"
               />
             </motion.div>

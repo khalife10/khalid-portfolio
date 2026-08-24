@@ -7,7 +7,7 @@ import { ArrowUpRight, CheckCircle2, Zap, Award, Star, Coffee, Users, Clock } fr
 import { cn } from "@/lib/utils";
 import { projects } from "@/lib/projects-data";
 
-const categories = ["Tous", "Application Web", "Mobile", "Solutions Entreprise"];
+const categories = ["Tous", "Cloud & DevOps", "Backend & Cloud", "Microservices", "Développement Web"];
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState("Tous");
@@ -88,11 +88,11 @@ export default function Projects() {
               transition={{ duration: 0.4 }}
             >
               <Link href={`/projets/${project.id}`} className="group flex flex-col gap-4">
-                <div className="aspect-4/5 rounded-4xl overflow-hidden bg-secondary border border-border relative">
-                  <img 
-                    src={project.image} 
+                <div className="aspect-4/5 rounded-4xl overflow-hidden bg-zinc-950 border border-border relative">
+                  <img
+                    src={project.image}
                     alt={project.title}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    className="w-full h-full object-contain p-4 transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                     <div className="w-16 h-16 rounded-full bg-white text-black flex items-center justify-center scale-75 group-hover:scale-100 transition-transform duration-300">
@@ -130,8 +130,8 @@ export default function Projects() {
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-12">
             {[
-              { label: "Projets Livrés", value: "5+", icon: <CheckCircle2 className="w-6 h-6" /> },
-              { label: "Cafés Consommés", value: "2.2k", icon: <Coffee className="w-6 h-6" /> },
+              { label: "Projets Réalisés", value: "5+", icon: <CheckCircle2 className="w-6 h-6" /> },
+              { label: "Stages Effectués", value: "4", icon: <CheckCircle2 className="w-6 h-6" /> },
               { label: "Disponibilité", value: "24/5", icon: <Clock className="w-6 h-6" /> }
             ].map((stat, i) => (
               <div key={i} className="flex flex-col gap-4">

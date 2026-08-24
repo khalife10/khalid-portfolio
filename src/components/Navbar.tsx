@@ -35,8 +35,8 @@ export function Navbar() {
         className="premium-blur border border-border/50 rounded-3xl md:rounded-full px-3 py-2 flex items-center justify-between md:justify-start w-full max-w-[95vw] md:w-auto gap-2 pointer-events-auto shadow-sm transition-all duration-300"
       >
           <Link href="/" className="px-3 md:px-4 py-2 flex items-center gap-2 group">
-            <div className="w-8 h-8 rounded-lg bg-royal-blue flex items-center justify-center text-white font-bold text-lg shrink-0">My</div>
-            <span className="font-bold text-lg tracking-tight">Portfolio</span>
+            <div className="w-8 h-8 rounded-lg bg-royal-blue flex items-center justify-center text-white font-bold text-lg shrink-0">KA</div>
+            <span className="font-bold text-lg tracking-tight">Khalid Abdel-Aziz</span>
           </Link>
         
         <div className="h-6 w-px bg-border/50 mx-2 hidden md:block" />
@@ -76,8 +76,8 @@ export function Navbar() {
             <SheetContent side="top" className="w-full p-6 border-none bg-background/95 backdrop-blur-xl">
                 <SheetHeader className="mb-8">
                   <SheetTitle className="text-left flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-lg bg-royal-blue flex items-center justify-center text-white font-bold text-lg">My</div>
-                    Portfolio
+                    <div className="w-8 h-8 rounded-lg bg-royal-blue flex items-center justify-center text-white font-bold text-lg">KA</div>
+                    Khalid Abdel-Aziz
                   </SheetTitle>
                 </SheetHeader>
               <div className="flex flex-col gap-4">

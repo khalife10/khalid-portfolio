@@ -3,14 +3,12 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
-import { useState, lazy, Suspense } from "react";
-import { ArrowRight, Code, Layout, Smartphone, Star, Mail, Linkedin, Github, Send, Cloud, Globe, Cpu, Zap } from "lucide-react";
+import { useState } from "react";
+import { ArrowRight, Code, Shield, Network, Mail, Phone, Github, Linkedin, Send, Cloud, Globe, Cpu, Zap, Award, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
-
-const TestimonialManager = lazy(() => import("@/components/testimonial-manager").then(mod => ({ default: mod.TestimonialManager })));
 
 const fadeInUp = {
   initial: { opacity: 0, y: 20 },
@@ -74,24 +72,24 @@ export default function Home() {
           variants={stagger}
           className="flex flex-col gap-8 max-w-4xl"
         >
-          <motion.h1 
+          <motion.h1
             variants={fadeInUp}
-            className="text-6xl md:text-8xl font-bold tracking-tight text-balance leading-[0.9]"
+            className="text-6xl md:text-8xl font-bold tracking-tight text-balance leading-[1.1]"
           >
-            Software <span className="text-royal-blue">Engineering</span>|
+            Ingénieur en <span className="text-royal-blue">Informatique</span>
           </motion.h1>
-          <motion.h1 
+          <motion.h1
             variants={fadeInUp}
-            className="text-6xl md:text-8xl font-bold tracking-tight text-balance leading-[0.9]"
+            className="text-6xl md:text-8xl font-bold tracking-tight text-balance leading-[1.1]"
           >
-          <span className="text-royal-blue">Web</span> Developer
+          <span className="text-royal-blue">Cloud</span> & Cybersécurité
           </motion.h1>
-          
-          <motion.p 
+
+          <motion.p
             variants={fadeInUp}
             className="text-xl md:text-2xl text-muted-foreground max-w-2xl leading-relaxed"
           >
-            Développeur <span className="text-royal-blue font-bold">Full-stack</span>, Passionné par le développement digital, je transforme vos idées en solutions innovantes et prêtes à l'usage.
+            Ingénieur en Informatique spécialisé en <span className="text-royal-blue font-bold">Cloud Computing</span> et <span className="text-royal-blue font-bold">Data Security</span>, avec une expertise en développement logiciel, infrastructures Cloud, DevOps, Kubernetes et réseaux & télécommunications.
           </motion.p>
           
           <motion.div variants={fadeInUp} className="flex flex-wrap gap-4 pt-4">
@@ -123,7 +121,7 @@ export default function Home() {
             <div className="aspect-square rounded-[3rem] overflow-hidden bg-secondary">
               <Image
                 src="/assets/profil.jpg"
-                alt="Abakar Djazime Saleh"
+                alt="Khalid Abdel-Aziz"
                 width={400}
                 height={400}
                 className={`w-full h-full object-cover object-top transition-all duration-500 ${isImageColor ? 'grayscale-0' : 'grayscale'} hover:grayscale-0`}
@@ -139,18 +137,22 @@ export default function Home() {
             transition={{ duration: 0.6 }}
             className="flex flex-col gap-6"
           >
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Transformer vos idées en solutions concrètes.</h2>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Transformer les technologies en solutions sécurisées et performantes.</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Passionné par l'innovation, je combine rigueur technique en génie logiciel et créativité en design pour transformer vos idées en solutions fiables et évolutives.
+              Ingénieur en Informatique spécialisé en Cloud Computing et Data Security, je m'intéresse à la conception, au déploiement et à la sécurisation des applications et infrastructures modernes. Mon parcours combine développement logiciel, Cloud, DevOps, cybersécurité, réseaux informatiques et télécommunications.
             </p>
             <div className="flex flex-col gap-4 py-4">
               <div className="flex items-center gap-4">
                 <div className="w-2 h-2 rounded-full bg-royal-blue" />
-                <span className="font-medium italic text-muted-foreground">Transformation Digital</span>
+                <span className="font-medium italic text-muted-foreground">Cloud & DevOps</span>
               </div>
               <div className="flex items-center gap-4">
                 <div className="w-2 h-2 rounded-full bg-royal-blue" />
-                <span className="font-medium italic text-muted-foreground"> Full-stack & Mobile</span>
+                <span className="font-medium italic text-muted-foreground">Cybersécurité</span>
+              </div>
+              <div className="flex items-center gap-4">
+                <div className="w-2 h-2 rounded-full bg-royal-blue" />
+                <span className="font-medium italic text-muted-foreground">Développement logiciel</span>
               </div>
             </div>
             <Button asChild variant="outline" size="lg" className="rounded-full px-8 self-start group">
@@ -171,30 +173,38 @@ export default function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="grid grid-cols-1 md:grid-cols-3 gap-12"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
           >
             <div className="flex flex-col gap-4 p-8 bg-white dark:bg-zinc-900 rounded-3xl shadow-sm border border-border/50">
               <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue">
                 <Cloud className="w-6 h-6" />
               </div>
-              <h3 className="text-xl font-bold">Site Web</h3>
-              <p className="text-muted-foreground">Développement de sites vitrines uniques, pour sublimer votre entreprise, vos services et maximiser votre impact sur le web.</p>
+              <h3 className="text-xl font-bold">Cloud & DevOps</h3>
+              <p className="text-muted-foreground">Déploiement et gestion d'applications conteneurisées, orchestration avec Kubernetes et automatisation des environnements de développement et de production.</p>
             </div>
-            
+
+            <div className="flex flex-col gap-4 p-8 bg-white dark:bg-zinc-900 rounded-3xl shadow-sm border border-border/50">
+              <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue">
+                <Shield className="w-6 h-6" />
+              </div>
+              <h3 className="text-xl font-bold">Cloud & Cybersécurité</h3>
+              <p className="text-muted-foreground">Mise en œuvre de solutions de sécurité pour protéger les applications, infrastructures, réseaux et communications entre services.</p>
+            </div>
+
             <div className="flex flex-col gap-4 p-8 bg-white dark:bg-zinc-900 rounded-3xl shadow-sm border border-border/50">
               <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue">
                 <Code className="w-6 h-6" />
               </div>
-              <h3 className="text-xl font-bold">Développement Full-stack</h3>
-              <p className="text-muted-foreground">Création d'applications web et mobiles robustes avec une logique serveur performante.</p>
+              <h3 className="text-xl font-bold">Développement Logiciel</h3>
+              <p className="text-muted-foreground">Conception et développement d'applications web, backend et architectures distribuées avec Java, Python, C#, Spring Boot, .NET et Quarkus.</p>
             </div>
-            
+
             <div className="flex flex-col gap-4 p-8 bg-white dark:bg-zinc-900 rounded-3xl shadow-sm border border-border/50">
               <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue">
-                <Layout className="w-6 h-6" />
+                <Network className="w-6 h-6" />
               </div>
-              <h3 className="text-xl font-bold">Design UI/UX</h3>
-              <p className="text-muted-foreground">Focus sur la simplicité et l'expérience utilisateur pour des interfaces à la fois esthétiques et fonctionnelles.</p>
+              <h3 className="text-xl font-bold">Réseaux & Télécoms</h3>
+              <p className="text-muted-foreground">Administration des infrastructures réseau, configuration des équipements, VLAN, analyse des performances et résolution des incidents.</p>
             </div>
           </motion.div>
         </div>
@@ -218,22 +228,22 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {[
             {
-              title: "Site Web ",
-              category: "Application Full-stack",
-              image: "/assets/acc.jpeg",
-              color: "bg-blue-50"
+              title: "Plateforme Microservices sécurisée sur Kubernetes",
+              category: "Cloud • DevOps • Cybersécurité",
+              image: "/assets/architecture-microservices-kubernetes.png",
+              color: "bg-zinc-950"
             },
             {
-              title: "BudgetFlow Mobile",
-              category: "Mobile & UX/UI",
-              image: "/assets/m1.jpeg",
-              color: "bg-zinc-50"
+              title: "Application Quarkus & DynamoDB",
+              category: "Backend • Cloud • Database",
+              image: "/assets/architecture-quarkus-dynamodb.png",
+              color: "bg-zinc-950"
             },
             {
-              title: "Application de Gestion des Formations",
-              category: "Solutions centralisées",
-              image: "/assets/photo4.jpg",
-              color: "bg-royal-blue/5"
+              title: "ERP de Gestion de Stock",
+              category: "Microservices • PostgreSQL",
+              image: "/assets/architecture-erp-stock.png",
+              color: "bg-zinc-950"
             }
           ].map((project, i) => (
             <motion.div 
@@ -245,10 +255,10 @@ export default function Home() {
               className={cn("group cursor-pointer", i === 2 && "md:col-span-2 lg:col-span-1")}
             >
               <div className={`aspect-video md:aspect-4/3 rounded-3xl overflow-hidden mb-6 ${project.color}`}>
-                <img 
-                  src={project.image} 
+                <img
+                  src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-contain p-4 transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
               <div className="flex justify-between items-center px-2">
@@ -265,22 +275,55 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Testimonials Preview */}
+      {/* Certifications & Formations */}
       <section className="bg-secondary/30 py-24 px-6">
         <div className="max-w-7xl mx-auto w-full flex flex-col gap-16">
           <div className="flex flex-col gap-4 text-center max-w-2xl mx-auto">
-            <h2 className="text-4xl font-bold italic text-royal-blue/60 uppercase tracking-widest mb-2">Avis</h2>
-            <h3 className="text-5xl font-bold tracking-tight">Collaborations & Retours</h3>
-            <p className="text-muted-foreground text-lg">Travailler ensemble pour transformer vos visions en réalité numérique.</p>
+            <h2 className="text-4xl font-bold italic text-royal-blue/60 uppercase tracking-widest mb-2">Parcours</h2>
+            <h3 className="text-5xl font-bold tracking-tight">Certifications & Formations</h3>
+            <p className="text-muted-foreground text-lg">Une formation d'ingénieur complétée par des certifications Cloud et Cybersécurité.</p>
           </div>
 
-          <Suspense fallback={
-            <div className="flex items-center justify-center py-12">
-              <div className="w-8 h-8 border-4 border-royal-blue border-t-transparent rounded-full animate-spin" />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div className="flex flex-col gap-6">
+              <div className="flex items-center gap-3">
+                <Award className="w-6 h-6 text-royal-blue" />
+                <h4 className="text-2xl font-bold">Certifications</h4>
+              </div>
+              <div className="flex flex-col gap-4">
+                {[
+                  "AWS Cloud Developing",
+                  "Network Security — Palo Alto",
+                  "Cloud Security — Palo Alto",
+                  "Honoris 21st Century Skills (Personal, Social, Entrepreneurship & Coding Data Analytics Skills)"
+                ].map((cert, i) => (
+                  <div key={i} className="flex items-center gap-4 p-5 bg-white dark:bg-zinc-900 rounded-2xl border border-border/50 shadow-sm">
+                    <div className="w-2 h-2 rounded-full bg-royal-blue shrink-0" />
+                    <span className="font-medium">{cert}</span>
+                  </div>
+                ))}
+              </div>
             </div>
-          }>
-            <TestimonialManager />
-          </Suspense>
+
+            <div className="flex flex-col gap-6">
+              <div className="flex items-center gap-3">
+                <GraduationCap className="w-6 h-6 text-royal-blue" />
+                <h4 className="text-2xl font-bold">Formations</h4>
+              </div>
+              <div className="flex flex-col gap-4">
+                {[
+                  { title: "Diplôme National d'Ingénieur en Informatique", school: "Université Centrale — École Polytechnique, Tunis", year: "2022 - 2025" },
+                  { title: "Licence en Réseaux et Télécommunications", school: "SUP'PTIC, Yaoundé", year: "2019 - 2022" },
+                ].map((f, i) => (
+                  <div key={i} className="flex flex-col gap-1 p-5 bg-white dark:bg-zinc-900 rounded-2xl border border-border/50 shadow-sm">
+                    <span className="text-xs font-bold text-royal-blue uppercase tracking-widest">{f.year}</span>
+                    <span className="font-bold">{f.title}</span>
+                    <span className="text-sm text-muted-foreground">{f.school}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -303,26 +346,26 @@ export default function Home() {
               {[
                 {
                   step: "01",
-                  title: "Découverte",
-                  desc: "Analyse approfondie de vos besoins et définition des objectifs stratégiques du projet.",
+                  title: "Analyse",
+                  desc: "Compréhension des besoins, identification des contraintes techniques et définition des objectifs du projet.",
                   icon: <Globe className="w-8 h-8" />
                 },
                 {
                   step: "02",
                   title: "Architecture",
-                  desc: "Conception de la structure logicielle et de l'expérience utilisateur (UX/UI).",
+                  desc: "Conception de l'architecture logicielle, Cloud, réseau et sécurité adaptée aux besoins de la solution.",
                   icon: <Cpu className="w-8 h-8" />
                 },
                 {
                   step: "03",
                   title: "Développement",
-                  desc: "Utilisation des technologies les plus performantes du marché.",
+                  desc: "Développement des applications et services avec mise en œuvre des bonnes pratiques d'ingénierie logicielle.",
                   icon: <Code className="w-8 h-8" />
                 },
                 {
                   step: "04",
-                  title: "Déploiement",
-                  desc: "Mise en production sécurisée et optimisation continue des performances.",
+                  title: "Déploiement & Sécurisation",
+                  desc: "Conteneurisation, déploiement sur Kubernetes, automatisation et mise en œuvre des mécanismes de sécurité et de supervision.",
                   icon: <Zap className="w-8 h-8" />
                 }
               ].map((item, i) => (
@@ -355,24 +398,36 @@ export default function Home() {
       <section id="contact" className="px-6 py-24 max-w-7xl mx-auto w-full">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-24">
           <div className="flex flex-col gap-8">
-            <h2 className="text-5xl md:text-6xl font-bold tracking-tight leading-[1.1]">Prêt à lancer votre prochain projet ?</h2>
+            <h2 className="text-5xl md:text-6xl font-bold tracking-tight leading-[1.1]">Un projet Cloud, DevOps ou logiciel à discuter ?</h2>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              Allier créativité, design et développement web pour propulser votre transformation digitale et renforcer votre visibilité sur le web., je suis prêt à relever le défi.
+              Je conçois, déploie et sécurise des applications et infrastructures modernes. Parlons de vos besoins en Cloud, cybersécurité, développement ou réseaux.
             </p>
-            
+
             <div className="flex flex-col gap-6 pt-8">
-              <div className="flex items-center gap-6 group">
+              <a href="mailto:khalifeabdelaziz@gmail.com" className="flex items-center gap-6 group">
                 <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue group-hover:bg-royal-blue group-hover:text-white transition-colors">
                   <Mail className="w-5 h-5" />
                 </div>
-                <span className="text-lg font-medium text-balance">djazimes@gmail.com</span>
-              </div>
-              <div className="flex items-center gap-6 group">
+                <span className="text-lg font-medium text-balance">khalifeabdelaziz@gmail.com</span>
+              </a>
+              <a href="tel:+23585848590" className="flex items-center gap-6 group">
+                <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue group-hover:bg-royal-blue group-hover:text-white transition-colors">
+                  <Phone className="w-5 h-5" />
+                </div>
+                <span className="text-lg font-medium">+235 85 84 85 90</span>
+              </a>
+              <a href="https://github.com/khalife10" target="_blank" rel="noopener noreferrer" className="flex items-center gap-6 group">
+                <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue group-hover:bg-royal-blue group-hover:text-white transition-colors">
+                  <Github className="w-5 h-5" />
+                </div>
+                <span className="text-lg font-medium">github.com/khalife10</span>
+              </a>
+              <a href="https://www.linkedin.com/in/khalid-abdel-aziz-86bb8433a/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-6 group">
                 <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 flex items-center justify-center text-royal-blue group-hover:bg-royal-blue group-hover:text-white transition-colors">
                   <Linkedin className="w-5 h-5" />
                 </div>
-                <span className="text-lg font-medium">linkedin.com/in/abakar-djazime</span>
-              </div>
+                <span className="text-lg font-medium">linkedin.com/in/khalid-abdel-aziz-86bb8433a</span>
+              </a>
             </div>
           </div>
 

@@ -7,8 +7,8 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "MyPortfolio | Designer & Développeur",
-  description: "Portfolio premium minimaliste - Designer web et développeur frontend.",
+  title: "Khalid Abdel-Aziz | Ingénieur Cloud & DevOps",
+  description: "Portfolio de Khalid Abdel-Aziz, Ingénieur en Informatique spécialisé en Cloud Computing, DevOps et Data Security.",
 };
 
 export default function RootLayout({
