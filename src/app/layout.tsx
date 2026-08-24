@@ -5,6 +5,7 @@ import ErrorReporter from "@/components/ErrorReporter";
 import Script from "next/script";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Khalid Abdel-Aziz | Ingénieur Cloud & DevOps",
@@ -44,6 +45,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <VisualEditsMessenger />
+        <Analytics />
       </body>
     </html>
   );
