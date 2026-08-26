@@ -1,4 +1,4 @@
-# MyPortfolio
+# Khalid-portfolio
 
 [![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/username/myportfolio)
 [![Next.js](https://img.shields.io/badge/Next.js-15.3.6-black)](https://nextjs.org/)
@@ -9,7 +9,11 @@ Un portfolio personnel moderne et interactif développé avec Next.js, présenta
 
 ## 🚀 À propos du projet
 
-MyPortfolio est un site web portfolio personnel conçu pour présenter mes réalisations, compétences techniques et expériences professionnelles de manière élégante et moderne. Le site offre une expérience utilisateur fluide avec des animations sophistiquées et une interface responsive.
+**Khalid-portfolio** est mon portfolio personnel conçu pour présenter mon profil professionnel et mes réalisations dans les domaines de l'informatique, du Cloud Computing, de la Data Security, du développement logiciel et des infrastructures.
+
+Le site propose une interface moderne, responsive et interactive permettant aux visiteurs de découvrir rapidement mon parcours, mes compétences techniques, mes projets et mes formations.
+
+L'objectif est également de fournir une présentation professionnelle de mon profil destinée aux recruteurs, entreprises et collaborateurs.
 
 ### Fonctionnalités principales
 
@@ -17,7 +21,6 @@ MyPortfolio est un site web portfolio personnel conçu pour présenter mes réal
 - **Projets** : Galerie détaillée de mes réalisations avec descriptions techniques
 - **À propos** : Présentation de mon parcours et compétences
 - **Contact** : Formulaire de contact et informations de contact
-- **Témoignages** : Section pour afficher les retours clients
 - **Design responsive** : Optimisé pour tous les appareils
 - **Mode sombre/clair** : Thème adaptatif
 
@@ -91,8 +94,7 @@ myportfolio/
 │   │   ├── page.tsx       # Page d'accueil
 │   │   ├── projets/       # Pages des projets
 │   │   ├── a-propos/      # Page à propos
-│   │   ├── contact/       # Page contact
-│   │   └── temoignages/   # Page témoignages
+│   │   └── contact/       # Page contact
 │   ├── components/        # Composants réutilisables
 │   │   ├── ui/           # Composants UI de base (shadcn/ui)
 │   │   ├── Navbar.tsx    # Barre de navigation
@@ -163,7 +165,6 @@ npm run lint     # Vérifie la qualité du code avec ESLint
 - **/projets/[id]** - Détails d'un projet spécifique
 - **/a-propos** - Présentation personnelle
 - **/contact** - Formulaire de contact
-- **/temoignages** - Avis et témoignages
 
 ### Fonctionnalités interactives
 - **Galerie de projets** : Navigation filtrée par catégories
@@ -219,11 +220,11 @@ Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de
 
 ## 📞 Contact
 
-**Votre Nom**
-- Email : votre.email@example.com
-- LinkedIn : [Votre LinkedIn](https://linkedin.com/in/votreprofil)
-- Portfolio : [votredomaine.com](https://votredomaine.com)
-- GitHub : [@votregithub](https://github.com/votregithub)
+**Khalid Abdel-Aziz**
+- Email : khalifeabdelaziz@gmail.com
+- LinkedIn : www.linkedin.com/in/khalid-abdel-aziz-86bb8433a
+- Portfolio : https://khalid-portfolio-c6rt.vercel.app/
+- GitHub : https://github.com/khalife10
 
 ---
 
